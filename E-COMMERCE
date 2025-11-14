@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple Shop</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f8f9fc;
+  }
+  header {
+    background: #0078ff;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+  }
+  h1 { margin: 0; font-size: 24px; }
+  .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 20px;
+  }
+  .card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    padding: 15px;
+    transition: 0.3s;
+  }
+  .card:hover { transform: scale(1.03); }
+  .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+  .title { font-weight: bold; margin: 10px 0 5px; }
+  .price { color: #0078ff; font-weight: bold; }
+  button {
+    background: #0078ff;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+  button:hover { background: #005fcc; }
+  footer {
+    text-align: center;
+    padding: 15px;
+    background: #eee;
+    font-size: 14px;
+    color: #555;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🛒 Simple Online Shop</h1>
+</header>
+
+<div class="container">
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Headphones_2.jpg" alt="Headphones">
+    <div class="title">Headphones</div>
+    <div class="price">₹1,999</div>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Nike_shoes.jpg" alt="Shoes">
+    <div class="title">Running Shoes</div>
+    <div class="price">₹2,499</div>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Wristwatch.jpg" alt="Watch">
+    <div class="title">Smart Watch</div>
+    <div class="price">₹3,499</div>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Ceramic_vase.jpg" alt="Vase">
+    <div class="title">Ceramic Vase</div>
+    <div class="price">₹799</div>
+    <button>Add to Cart</button>
+  </div>
+</div>
+
+<footer>
+  © 2025 Simple Shop. All rights reserved.
+</footer>
+
+</body>
+</html>
